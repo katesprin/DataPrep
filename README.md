@@ -32,10 +32,10 @@ The notebook demonstrates a clear, reproducible workflow commonly used in data s
 
 * Jupyter Notebook
 * Python:
-** pandas
-** numpy
-** matplotlib
-** seaborn
+  * pandas
+  * numpy
+  * matplotlib
+  * seaborn
 
 ## Notes
 
