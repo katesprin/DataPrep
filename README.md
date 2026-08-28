@@ -44,4 +44,4 @@ The notebook demonstrates a clear, reproducible workflow commonly used in data s
 
 ## Author
 
-Kate Nikitina
+Kateryna Nikitina
