@@ -36,6 +36,12 @@ The notebook demonstrates a clear, reproducible workflow commonly used in data s
   * numpy
   * matplotlib
   * seaborn
+  * scipy
+  * scikit-learn
+  * statsmodels
+  * xgboost
+  * shap
+  * tqdm
 
 ## Notes
 
