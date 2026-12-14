@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project focuses on **data cleaning, preprocessing, and exploratory analysis** as part of the STA 6714 final project. The purpose of this notebook is to transform raw data into an analysis-ready format suitable for statistical modeling and inference.
+This project focuses on **data cleaning, preprocessing, and exploratory analysis**. The purpose of this notebook is to transform raw data into an analysis-ready format suitable for statistical modeling and inference.
 
 The notebook demonstrates a clear, reproducible workflow commonly used in data science and applied statistics projects.
 
@@ -50,4 +50,4 @@ The notebook demonstrates a clear, reproducible workflow commonly used in data s
 
 ## Author
 
-Kateryna Nikitina
+Kate Nikitina
