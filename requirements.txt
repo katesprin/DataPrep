@@ -1,6 +1,11 @@
-Jupyter
-Python:
 pandas
 numpy
 matplotlib
 seaborn
+scipy
+scikit-learn
+statsmodels
+xgboost
+shap
+tqdm
+jupyter
