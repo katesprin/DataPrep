@@ -1,1 +1,19 @@
-.ipynb_checkpoints/ __pycache__/ *.pyc .DS_Store .env venv/
+# Large detailed file (download separately, see data/README.md)
+data/listings_detailed.csv
+*.csv.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
