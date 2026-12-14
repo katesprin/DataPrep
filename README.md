@@ -1,4 +1,4 @@
-# STA 6714 Final Project – Data Preparation
+# Data Preparation
 
 ## Project Overview
 
