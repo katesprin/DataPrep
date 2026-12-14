@@ -7,5 +7,4 @@ scikit-learn
 statsmodels
 xgboost
 shap
-tqdm
 jupyter
