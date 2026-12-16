@@ -10,7 +10,7 @@
 
 What sets the nightly price of an Airbnb in South Florida, and how well can it be predicted? This project joins Inside Airbnb's summary and detailed listings files, engineers features (bathrooms parsed from text, shared-bath and monthly-rental flags), splits the data **before** any capping or imputation so nothing leaks from the test set, tunes XGBoost with cross-validation, and explains the model with SHAP.
 
-📓 **[Notebook](notebooks/STA6714-Final_Project-DataPrep.ipynb)** · 🌐 **[Notebook with all outputs (HTML)](reports/STA6714-Final_Project-DataPrep.html)**
+ **[Notebook](notebooks/STA6714-Final_Project-DataPrep.ipynb)** ·  **[Notebook with all outputs (HTML)](reports/STA6714-Final_Project-DataPrep.html)**
 
 > Final project for STA 6714: Data Preparation. A companion R analysis of an earlier snapshot (December 2024) is in [ProjectAirbnb](https://github.com/katesprin/ProjectAirbnb).
 
